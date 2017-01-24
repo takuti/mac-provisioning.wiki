@@ -1,0 +1,19 @@
+- [ ] Download this repo and run `./install.sh`
+- System preference
+  - Track pad
+    - [ ] Tap to click
+  - Keyboard
+    - [ ] Disable mission control shortcuts
+    - [ ] Modifier keys: caps lock -> ctrl
+    - [ ] Disable accessibility shortcuts and use cmd+space to select the previous input source
+  - Desktop & screen saver
+    - [ ] Never
+  - Siri
+    - [ ] Disable
+  - Dock
+    - [ ] Left
+- TotalSpaces 2: `open /usr/local/Caskroom/totalspaces/2.5.0/TotalSpaces2.app`
+  - [ ] [Modify system integrity protection](https://totalspaces.binaryage.com/elcapitan)
+  - [ ] Set ctrl+{1,2,3} hotkeys for moving spaces (disable transition, notification graphic)
+- Better Touch Tool
+  - [ ] Add ctrl+{up,down,left,right} shortcut for window maximization

@@ -1,4 +1,5 @@
 - [ ] Download this repo and run `./install.sh`
+- [ ] `pip install neovim`
 - System preference
   - Track pad
     - [ ] Tap to click

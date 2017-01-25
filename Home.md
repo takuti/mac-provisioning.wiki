@@ -18,5 +18,7 @@
   - [ ] Set ctrl+{1,2,3} hotkeys for moving spaces (disable transition, notification graphic)
 - Better Touch Tool
   - [ ] Add ctrl+{up,down,left,right} shortcut for window maximization
+  - [ ] Move window next window by Opt+Shift+up
 - Alfread
   - [ ] alc custom web search `http://eow.alc.co.jp/search?q={query}`
+- [ ] `/etc/hosts`

@@ -6,7 +6,7 @@
   - Keyboard
     - [ ] Disable mission control shortcuts
     - [ ] Modifier keys: caps lock -> ctrl
-    - [ ] Disable accessibility shortcuts and use cmd+space to select the previous input source
+    - [ ] Disable spotlight shortcuts and use cmd+space to select the previous input source
   - Desktop & screen saver
     - [ ] Never
   - Siri

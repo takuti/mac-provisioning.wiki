@@ -1,6 +1,8 @@
 - [ ] Download this repo and run `./install.sh`
 - [ ] `pip install neovim`
 - System preference
+  - General
+    - [ ] Use dark menu bar
   - Track pad
     - [ ] Tap to click
   - Keyboard
@@ -13,6 +15,10 @@
     - [ ] Disable
   - Dock
     - [ ] Left
+  - Energy saver
+    - [ ] Turn display off after "Never"
+    - [ ] Disable power nap while plugged into a power adapter
+    - [ ] Show percentage on menu bar
 - TotalSpaces 2: `open /usr/local/Caskroom/totalspaces/2.5.0/TotalSpaces2.app`
   - [ ] [Modify system integrity protection](https://totalspaces.binaryage.com/elcapitan)
   - [ ] Set ctrl+{1,2,3} hotkeys for moving spaces (disable transition, notification graphic)

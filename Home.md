@@ -9,6 +9,7 @@
     - [ ] Disable mission control shortcuts
     - [ ] Modifier keys: caps lock -> ctrl
     - [ ] Disable spotlight shortcuts and use cmd+space to select the previous input source
+    - [ ] Customize touch bar: Remove Siri button
   - Desktop & screen saver
     - [ ] Never
   - Siri
